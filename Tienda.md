@@ -1,1 +1,1 @@
-<img width="652" height="574" alt="Diagrama Tienda drawio" src="https://github.com/user-attachments/assets/a71f40c3-16ee-40eb-8722-15deadfb91e6" />
+<img width="572" height="704" alt="Diagrama Tienda" src="https://github.com/user-attachments/assets/48cb9559-d2ab-4811-a0c3-b4b36de2b0aa" />
